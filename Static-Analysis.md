@@ -23,7 +23,8 @@ Több helyen előfordult az, hogy változóknak, függvényeknek nem volt megadv
 
 pl. 
 ```
-public class EditHabitActivity extends AppCompatActivity implements TimePickerFragment.OnTimeSetListener {
+public class EditHabitActivity extends AppCompatActivity 
+    implements TimePickerFragment.OnTimeSetListener {
 
     //(...)
 
@@ -40,6 +41,18 @@ public class EditHabitActivity extends AppCompatActivity implements TimePickerFr
     TextView reminderTimeTextView;    //protected hozzáadva
 
     (...)
+```
+
+### Egyéb, ritkább javítások:
+Ezek közé tartozik például az, hogy egy ```switch case``` -hez hozzáadtam egy default ágat (pl. HabitList.sort() -ban), illetve, hogy ahol nem volt konzisztens a kódolási stílus (sehol nem fordult elő aláhúzást, csak ott), azt is kijavítottam.
+
+pl.
+```
+public class ExampleUnitTest {
+    @Test
+    addition_isCorrect() {    // ->  additionIsCorrect()
+    //(...)
+    }  
 ```
 
 
