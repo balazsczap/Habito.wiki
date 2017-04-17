@@ -1,2 +1,2 @@
-# Static Analysis dokumnetáció
+# Static Analysis dokumentáció
 \- Ujhelyi Benedek
