@@ -14,9 +14,32 @@ pl. ReminderUtils:
 public class ReminderUtils {
 
         private static final String TAG = "ReminderUtils";    //törölve
-        (...)
+        //(...)
 ```
 Ehhez hasonlóan távolítottam el a nem használt import -okat, illetve egy nem használt osztályt is eltávolítottam: ColorUtils
 
+### Explicit láthatósági beállítások
+Több helyen előfordult az, hogy változóknak, függvényeknek nem volt megadva explicit, hogy milyen láthatóságúak. Hogy ne default legyen, ezeket általában ```protected``` kulcsszóval láttam el.
+
+pl. 
+```
+public class EditHabitActivity extends AppCompatActivity implements TimePickerFragment.OnTimeSetListener {
+
+    //(...)
+
+    @BindView(R.id.et_habit_name)
+    EditText nameEditText;            //protected hozzáadva
+
+    @BindView(R.id.spinner_reset)
+    Spinner resetFrequencySpinner;    //protected hozzáadva
+
+    @BindView(R.id.et_habit_target)
+    EditText targetEditText;          //protected hozzáadva
+
+    @BindView(R.id.tv_reminder_time)
+    TextView reminderTimeTextView;    //protected hozzáadva
+
+    (...)
+```
 
 
