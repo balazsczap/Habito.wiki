@@ -50,7 +50,7 @@ pl.
 ```
 public class ExampleUnitTest {
     @Test
-    addition_isCorrect() {    // ->  additionIsCorrect()
+    public void additionIsCorrect() throws Exception {    // ->  additionIsCorrect()
     //(...)
     }  
 ```
