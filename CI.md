@@ -2,19 +2,19 @@
 
 #### Létrehoztam a .travis.yml fájlt, a Travis oldalán található [Androidos útmutató](https://docs.travis-ci.com/user/languages/android/) alapján.
   Először a `> java.lang.UnsupportedClassVersionError: com/android/build/gradle/AppPlugin : Unsupported major.minor version 52.0` üzenetet javítottam: szükség volt a 8-as JDK-ra
-```
+```yaml
 jdk:
   - oraclejdk8
 ```
 
 Ezt követően a következő hibaüzenetet kaptam:
-```
+```java
 > You have not accepted the license agreements of the following SDK components:
   [Android SDK Build-Tools 25.0.2, Android SDK Platform 25].
 ```
 
 Erre több próbálkozás után az jelentette a megoldást, hogy fel kellett venni a következő repositorykat a komponensek közé:
-```
+```yaml
   - extra-android-m2repository
   - extra-google-android-support
   - extra-google-m2repository
@@ -23,6 +23,7 @@ Erre több próbálkozás után az jelentette a megoldást, hogy fel kellett ven
 (közben kikapcsoltam az email-értesítéseket, hiszen nem kritikus hiba jelenleg, ha nem buildelődik a projekt, így csak idegesítő volt)
 
 Ez után már ment a build folyamat, viszont a lintelésen elbukott a buildelés: ez természetesen azért történt, mert a statikus kódanalízis előtt hoztam létre a build-rendszert. Ennek a megoldása az `app/build.gradle` fájl android{} részében kellett kikapcsolni a lint miatt való abortot:
+
 ```
 lintOptions { 
   abortOnError false 
@@ -31,7 +32,7 @@ lintOptions {
 Ezt később vissza lehet majd kapcsolni, ha készen vagyunk a statikus analízissel.
 
 Ez után a következő volt a hiba:
-```
+```java
 Execution failed for task ':app:connectedDebugAndroidTest'.
 > com.android.builder.testing.api.DeviceException: No connected devices!
 ```
@@ -39,7 +40,7 @@ Ez, mint kis utánajárás után kiderült, azért van, mert a projektünk emul�
 Viszont, a 25-ös API-hoz nincs a Travis-en támogatás (4 build után derült ki), így a 22-es API-jű emulátorral kell tesztelni.
  
 Az ezt megvalósító kódrészek:
-```
+```yaml
 components:
   ...
   - android-22
