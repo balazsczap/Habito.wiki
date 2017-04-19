@@ -58,7 +58,7 @@ public class ExampleUnitTest {
 Ezekkel a javításokkal a Codacy "B" értékeléséről "A"-ra sikerült feljavítani a projektet.
 A legjelentősebb javulás az "Error Prone" hibák javításában történt, ahol 40%-ról 89%-ra sikerült ugrani. (a 100%-ot nem tudtam elérni, mivel azt nem érzékeli, hogy dokumentáltam a szerinte dokumentálatlan függvényeket.)
 
-Itt látható egy fotó a kezdeti Codacy érétkelésről:
+Itt látható egy fotó a kezdeti Codacy értékelésről:
 ![](https://github.com/balazsczap/Habito/blob/StaticAnalysis/WikiDocumentation/Codacy/CodacyInit.jpg)
 
 
