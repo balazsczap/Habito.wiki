@@ -16,7 +16,7 @@ public class ReminderUtils {
         private static final String TAG = "ReminderUtils";    //törölve
         //(...)
 ```
-Ehhez hasonlóan távolítottam el a nem használt import -okat, illetve egy nem használt osztályt is eltávolítottam: ColorUtils
+Ehhez hasonlóan távolítottam el a nem használt import -okat, illetve egy nem használt osztályt is töröltem: ColorUtils
 
 ### Explicit láthatósági beállítások
 Több helyen előfordult az, hogy változóknak, függvényeknek nem volt megadva explicit, hogy milyen láthatóságúak. Hogy ne default legyen, ezeket általában ```protected``` kulcsszóval láttam el.
