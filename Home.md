@@ -1,7 +1,7 @@
-# Habito - IET dokumentáció
+# Habito - IET documentation
 
-Czap Balázs        - CI, revied by Ujhelyi Benedek  
-Kovács Tibor       - Static Analysis, review by Czap Balázs  
-Ujhelyi Benedek  
-Végh Éva  
+**Czap Balázs**   - CI, reviwed by Ujhelyi Benedek  
+**Kovács Tibor**  - Static Analysis, reviewed by Czap Balázs  
+**Ujhelyi Benedek**  
+**Végh Éva**  
 
