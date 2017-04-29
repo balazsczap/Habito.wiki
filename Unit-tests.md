@@ -38,5 +38,5 @@ Létrehoztam a HabitUnitTest osztályt, amiben felhasználtam a Mockito csomagok
 
 ## Összefoglalás
 
-Összességében nem volt egyszerű ehhez a projekthez unit teszteket írni, mert a komponensek nehezen tesztelhetőek egymástól függetlenül. A legtöbb osztályban található Android-specifikus tulajdonság, ami miatt inkább integrációs teszteket lenne egyszerű készíteni. A models és utils package mentes ezektől, viszont a legtöbb models-beli osztály final volt, tehát nem mockolható. Sok osztály metódusaiban találtam példányosítást, ami szintén megnehezíti a unit tesztek írását.
+Összességében nem volt egyszerű ehhez a projekthez unit teszteket írni, mert a komponensek nehezen tesztelhetőek egymástól függetlenül. A legtöbb osztályban található Android-specifikus tulajdonság, ami miatt inkább integrációs teszteket lenne egyszerű készíteni. A models és utils package mentes ezektől, viszont a legtöbb models-beli osztály final volt, tehát nem mockolható. Sok osztály metódusaiban találtam belső példányosítást, ami szintén megnehezíti a unit tesztek írását, hiszen ezektől függ a tesztelendő osztály, és nem tudjuk ezeket mockolni.
 
