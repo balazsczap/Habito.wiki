@@ -27,5 +27,10 @@ A utils package osztályinak **28%-a (2/7), metódusainak 13%-a (6/46) és a for
 * A **HabitoDateUtils** osztály 21 metódusából 5-öt tudtunk tesztelni **(23%)**, ami a 70 forrás sorból 19-et **(27%)** jelent.
 * A **HabitoStringUtils** osztály 2 metódusából 1-et tudtunk tesztelni **(50%)**, ami az 3 forrás sorból 1-et **(33%)** jelent, azonban **ez a teljes publikus API**-t lefedi.
 
+[image: Project coverage](http://i.imgur.com/T2drQKs.jpg)
 
+[image: Package coverage](http://i.imgur.com/ro9YsJ2.jpg)
 
+[image: models package coverage](http://i.imgur.com/XtRshfW.jpg)
+
+[image: utils package coverage](http://i.imgur.com/mNrJjRP.jpg)
